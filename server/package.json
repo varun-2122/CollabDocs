@@ -1,0 +1,32 @@
+{
+  "name": "collabdocs-server",
+  "version": "1.0.0",
+  "main": "server.ts",
+  "scripts": {
+    "dev": "tsx watch server.ts",
+    "start": "tsx server.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test server.test.ts"
+  },
+  "keywords": ["collaboration", "yjs", "crdt", "websocket", "postgresql"],
+  "author": "varun-2122",
+  "license": "ISC",
+  "description": "Real-time CRDT collaboration and persistence server for CollabDocs",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/varun-2122/CollabDocs.git"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.1.0",
+    "dotenv": "^18.0.3",
+    "ws": "^8.21.3",
+    "y-websocket": "^1.5.4",
+    "yjs": "^13.6.32"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.2",
+    "@types/ws": "^8.18.1",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
