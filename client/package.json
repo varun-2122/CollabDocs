@@ -1,0 +1,44 @@
+{
+  "name": "collabdocs-client",
+  "private": true,
+  "version": "1.0.0",
+  "author": "varun-2122",
+  "description": "Real-time collaborative rich-text editor frontend for CollabDocs",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/varun-2122/CollabDocs.git"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@tiptap/extension-collaboration": "^2.26.0",
+    "@tiptap/extension-collaboration-cursor": "^2.26.0",
+    "@tiptap/extension-underline": "^2.26.0",
+    "@tiptap/react": "^2.26.0",
+    "@tiptap/starter-kit": "^2.26.0",
+    "lucide-react": "^1.47.0",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "y-websocket": "^1.5.4",
+    "yjs": "^13.6.23"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^24.13.3",
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.7",
+    "@vitejs/plugin-react": "^6.1.1",
+    "eslint": "^10.10.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.6",
+    "globals": "^17.12.0",
+    "typescript": "~6.0.2",
+    "typescript-eslint": "^8.69.0",
+    "vite": "^8.3.0"
+  }
+}
